@@ -12,7 +12,8 @@
 * Name of the file: .gitlab-ci.yml
 
 # The CICD YAML File Structure
-`stages:
+`
+stages:
   - build
   - test 
   - deploy
