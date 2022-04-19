@@ -12,7 +12,7 @@
 * Name of the file: .gitlab-ci.yml
 
 # The CICD YAML File Structure
-`
+```
 stages:
   - build
   - test 
@@ -49,4 +49,4 @@ deploy_b:
   stage: deploy
   script:
     - echo "This job deploy something else"
-`
+```
