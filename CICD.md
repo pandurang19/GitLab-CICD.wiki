@@ -50,3 +50,4 @@ deploy_b:
   script:
     - echo "This job deploy something else"
 ```
+VIDEO Referance (CICD Pieline and GitLab installation on local)[https://www.youtube.com/watch?v=HSV-Kky9N5E]
