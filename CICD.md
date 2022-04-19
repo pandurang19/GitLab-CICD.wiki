@@ -10,3 +10,7 @@
 * Sequentially defined scripts in a YAML file
 * YAML file in a root path
 * Name of the file: .gitlab-ci.yml
+
+# The CICD YAML File Structure
+`stages
+`
