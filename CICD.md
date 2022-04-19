@@ -5,6 +5,12 @@
 * **Test** - Checks the interaction between build if the app is working
 * **Deploy** - Deploy the app to Production
 
+# Benefits of using CICD
+* Automated Deployments
+* Automated testing and vulnerability scanning
+* Clear traceable build process
+* System of records
+
 # What should you need to use GitLab CICD
 * Code hosted on Git
 * Sequentially defined scripts in a YAML file
