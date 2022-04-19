@@ -21,6 +21,11 @@
 * **Stages** - Which defines when to run jobs. For example. Stages that runs tests after stages that compiles code. 
 * **Jobs** - Which defines when to do. For example. job that compiles and test code.
 
+# GitLab Runners
+* Runners are applications that executes gitlab jobs as a part of pipeline
+* GitLab provides public runners
+* You can self manage your own runners on private infrastructure
+
 # The CICD YAML File Structure: .gitlab-ci.yml
 ```
 stages:
