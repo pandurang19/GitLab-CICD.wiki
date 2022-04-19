@@ -17,6 +17,10 @@
 * YAML file in a root path
 * Name of the file: .gitlab-ci.yml
 
+# GitLab Pipelines
+* **Stages** - Which defines when to run jobs. For example. Stages that runs tests after stages that compiles code. 
+* **Jobs** - Which defines when to do. For example. job that compiles and test code.
+
 # The CICD YAML File Structure: .gitlab-ci.yml
 ```
 stages:
