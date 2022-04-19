@@ -66,5 +66,5 @@ deploy_b:
     - echo "This job deploy something else"
 ```
 VIDEO Referance 
-[CICD Pieline and GitLab installation on local](https://www.youtube.com/watch?v=HSV-Kky9N5E)
-[Building a Kubernetes CI/CD Pipeline with GitLab and Helm](https://www.youtube.com/watch?v=8Ao5WcMJJ2c)
+1. [CICD Pieline and GitLab installation on local](https://www.youtube.com/watch?v=HSV-Kky9N5E)
+2. [Building a Kubernetes CI/CD Pipeline with GitLab and Helm](https://www.youtube.com/watch?v=8Ao5WcMJJ2c)
