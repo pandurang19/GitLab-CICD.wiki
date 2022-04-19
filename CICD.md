@@ -12,5 +12,40 @@
 * Name of the file: .gitlab-ci.yml
 
 # The CICD YAML File Structure
-`stages
+`stages:
+  - build
+  - test 
+  - deploy
+
+image: alpine
+
+build_a:
+  stage: build
+  script:
+    - echo "This job build something"
+
+build_b:
+  stage: build
+  script:
+    - echo "This job build something else"
+
+test_a:
+  stage: test
+  script:
+    - echo "This job test something"
+
+test_b:
+  stage: test
+  script:
+    - echo "This job test something else"
+
+deploy_a:
+  stage: deploy
+  script:
+    - echo "This job deploy something"
+
+deploy_b:
+  stage: deploy
+  script:
+    - echo "This job deploy something else"
 `
